@@ -10,12 +10,13 @@ function MoveEvent(entity, x, y, speed)
   local vx, vy = nx * speed, ny * speed
 
   local ex, ey = entity.X, entity.Y
-  while entity.X ~= x and entity.Y ~= y do
+  while ex ~= x and ey ~= y do
     if x > ex then ex = math.min(ex + vx, x)
     else           ex = math.max(ex + vx, x) end
     if y > ey then ey = math.min(ey + vy, y)
     else           ey = math.max(ey + vy, y) end
     entity.X, entity.Y = ex, ey
+    TL.Step()
   end
 end
 ```
