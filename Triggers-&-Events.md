@@ -60,4 +60,4 @@ function OnMouseHoverTrigger(l, t, w, h)
 end
 ```
 
-As best practice all of your events and triggers should be named as such, either contained inside a namespace titled "Event" and "Trigger" respectively, or in the function name itself. If you're ever confused about whether an event is a trigger or not, as a general rule, triggers do not modify the program state and events might.
+As best practice all of your events and triggers should be named as such, either contained inside a namespace titled "Event" and "Trigger" respectively, or in the function name itself. If you're ever confused about whether an event is a trigger or not, as a general rule, triggers do not modify the program state and events usually do.
