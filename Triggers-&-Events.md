@@ -49,7 +49,7 @@ end
 Here's an example trigger that will check to see if the mouse hovers inside of a rectangle.
 
 ```lua
-function OnMouseHoverTrigger(l, t, w, h)
+function TriggerOnMouseHover(l, t, w, h)
   TL.CheckInfiniteLoop()
   local r, b = l + w, t + h
   local x, y = love.mouse.getPosition()
