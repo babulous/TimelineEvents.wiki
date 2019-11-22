@@ -8,7 +8,9 @@ Functions that are meant to be used inside of Timelines are called "events." The
   end
 ```
 
-Triggers are a specific type of event. Triggers are like your callbacks, they stop execution of the timeline until the required thing happens. Examples are input triggers like `TL.Trigger.OnKeyPress(k)`. Unlike any old event, triggers have a little bit of a format to them. Triggers typically look like this.
+Triggers are a specific type of event. Triggers are like your callbacks, they stop execution of the timeline until the required thing happens. Examples are input triggers like `TL.Trigger.OnKeyPress(k)`. Unlike any old event, triggers have a little bit of a format to them. 
+
+Triggers typically look like this.
 
 ```lua
 function MyTrigger()
