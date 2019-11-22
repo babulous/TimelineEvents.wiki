@@ -1,7 +1,11 @@
 Functions that are meant to be used inside of Timelines are called "events." There's no special structure of anything associated with events other than that they use the Timeline API, this means any functions in the `TL.Event` or `TL.Trigger` namespaces, or the functions `TL.Step()` and `TL.Current()`. Using this API outside of a timeline will result in an error. That said, no setup is needed to write events, it's about how you intend to use them, not how you make them.
 
 ```lua
-  -- todo event example
+  function MyEvent()
+    print("Hello world!")
+    TL.Event.Wait(1)
+    print("Bye!")
+  end
 ```
 
 Triggers are a specific type of event. Triggers are like your callbacks, they stop execution of the timeline until the required thing happens. Examples are input triggers like `TL.Trigger.OnKeyPress(k)`. Unlike any old even, triggers have a little bit of a format to them. Triggers typically look like this.
