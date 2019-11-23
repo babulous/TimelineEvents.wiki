@@ -4,4 +4,10 @@ The event API includes all of the functions inside of TimelineEvents that MUST b
 TL.Step()
 ```
 
-This function is the heart of events. It's job is simple, it will stop execution for one frame, or until the next time `timeline:Step()` is called
+This function is the heart of events. It's job is simple, it will stop execution for one frame, or until the next time `timeline:Step()` is called.
+
+```lua
+TL.Current()
+```
+
+This function will simply return the timeline object that is currently running.
