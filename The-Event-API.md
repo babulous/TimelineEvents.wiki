@@ -6,12 +6,22 @@ The event API includes all of the functions inside of TimelineEvents that MUST b
 TL.Step()
 ```
 
-This function is the heart of events. It's job is simple, it will stop execution for one frame, or until the next time `timeline:Step()` is called.
-<br/> 
-<br/> 
+The heart of events. It's job is simple, it will stop execution for one frame, or until the next time `timeline:Step()` is called. <br/><br/> 
 
 ```lua
 TL.Current()
 ```
 
-This function will simply return the timeline object that is currently running.
+Simply returns the timeline object that is currently running. <br/><br/>
+
+```lua
+TL.Event.Kill([index])
+```
+
+Kill a timeline relative to the currently running timeline based on `index`. A positive `index` returns an error. An `index` of `0` will kill the current timeline. The default value for `index` is `0`.<br/><br/>
+
+```lua
+TL.Event.Die()
+```
+
+Kill the currently running timeline. Equivelant to `TL.Event.Kill(0)`
