@@ -1,5 +1,6 @@
 The event API includes all of the functions inside of TimelineEvents that MUST be called within a timeline. If you call any of the functions on this page outside of a timeline TLE will return an error.
-<br/>
+<br/> 
+<br/> 
 
 ```lua
 TL.Step()
