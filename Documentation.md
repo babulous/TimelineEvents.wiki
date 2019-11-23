@@ -3,12 +3,14 @@ dt = TL.GetDT()
 ```
 
 Get the time between the last frame in seconds. This value is equivalent to the `dt` parameter in `love.update(dt)`
+<br/><br/>
 
 ```lua
 frame = TL.GetFrame()
 ```
 
 Get the number of frames that have passed up to this point.
+<br/><br/>
 
 ```lua
 TL.Peek(trigger)
