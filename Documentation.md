@@ -4,7 +4,7 @@
 TL.Attach()
 ```
 
-TLE uses love's callbacks to test some of the conditions for it's built in triggers. This function will automatically attach all the necessary functions to love's callbacks without replacing your own code. Just call this function inside of your `love.load()` callback. If you don't want that for whatever reason you can call the callbacks below in your own code, which mirror love's callbacks.
+TLE uses love's callbacks to test some of the conditions for it's built in triggers. This function will automatically attach all the necessary functions to love's callbacks without replacing your code. Just call this function inside of your `love.load()` callback. If you don't want that for whatever reason you can call the callbacks below in your own code, which mirror love's callbacks.
 
 ```lua
 TL.mousepressed(...)
