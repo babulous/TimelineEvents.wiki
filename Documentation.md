@@ -28,7 +28,6 @@ TL.keypressed(...)
 TL.keyreleased(...)
 TL.textinput(...)
 ```
-<br/><br/>
 
 ### Basic functions
 
