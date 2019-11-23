@@ -1,3 +1,38 @@
+### Setting up
+
+```lua
+TL.Attach()
+```
+
+TLE uses love's callbacks to test some of the conditions for it's built in triggers. This function will automatically attach all the necessary functions to love's callbacks without replacing your own code. If you don't want that for whatever reason you can call the callbacks below in your own code, which mirror love's callbacks.
+<br/><br/>
+
+```lua
+TL.mousepressed(...)
+TL.mousereleased(...)
+TL.mousereleased(...)
+TL.wheelmoved(...)
+TL.mousefocus(...)
+TL.focus(...)
+TL.resize(...)
+TL.visible(...)
+TL.joystickpressed(...)
+TL.joystickreleased(...)
+TL.joystickadded(...)
+TL.joystickremoved(...)
+TL.joystickaxis(...)
+TL.joystickhat(...)
+TL.gamepadpressed(...)
+TL.gamepadreleased(...)
+TL.gamepadaxis(...)
+TL.keypressed(...)
+TL.keyreleased(...)
+TL.textinput(...)
+```
+<br/><br/>
+
+### Basic functions
+
 ```lua
 dt = TL.GetDT()
 ```
