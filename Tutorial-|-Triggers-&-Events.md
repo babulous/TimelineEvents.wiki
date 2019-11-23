@@ -16,7 +16,7 @@ function MoveEvent(entity, x, y, speed)
     if y > ey then ey = math.min(ey + vy, y)
     else           ey = math.max(ey + vy, y) end
     entity.X, entity.Y = ex, ey
-    TL.Step()
+    TL.Step() -- because we call TL.Step(), this function is referred to as an "event."
   end
 end
 ```
