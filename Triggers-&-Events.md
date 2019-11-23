@@ -67,7 +67,7 @@ A special property of triggers that are correctly written is their ability to be
 ```lua
 function love.update(dt)
   if TL.Peek(TL.Trigger.KeyPressed) then
-   print(TL.GetPeekResults())
+    print(TL.GetPeekResults())
   end
 end
 ```
