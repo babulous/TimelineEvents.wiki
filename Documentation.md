@@ -1,9 +1,15 @@
 ```lua
-TL.GetDT()
+dt = TL.GetDT()
 ```
+
+Get the time between the last frame in seconds. This value is equivalent to the `dt` parameter in `love.update(dt)`
+
 ```lua
-TL.GetFrame()
+frame = TL.GetFrame()
 ```
+
+Get the number of frames that have passed up to this point.
+
 ```lua
 TL.Peek(trigger)
 ```
