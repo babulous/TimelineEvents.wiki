@@ -1,4 +1,4 @@
-Functions that are meant to be used inside of Timelines are called "events." There's no special structure of anything associated with events other than that they use the Timeline API, this means any functions in the `TL.Event` or `TL.Trigger` namespaces, or the functions `TL.Step()` and `TL.Current()`. Using this API outside of a timeline will result in an error. That said, no setup is needed to write events, it's about how you intend to use them, not how you make them.
+Functions that are meant to be used inside of Timelines are called "events." There's no special structure of anything associated with events other than that they use the Event API, this means any functions in the `TL.Event` or `TL.Trigger` namespaces, or the functions `TL.Step()` and `TL.Current()`. Using this API outside of a timeline will result in an error. That said, no setup is needed to write events, it's about how you intend to use them, not how you make them.
 
 Here's an event that will move an entity in the format `entity = { X = [number], Y = [number] }` to a position by a given speed.
 
