@@ -61,3 +61,5 @@ end
 ```
 
 As best practice all of your events and triggers should be named as such, either contained inside a namespace titled "Event" and "Trigger" respectively, or in the function name itself. If you're ever confused about whether an event is a trigger or not, as a general rule, triggers do not modify the program state and events usually do.
+
+A special property of triggers that are correctly written is their ability to be used in the `TL.Peek(trigger)` function. This function lets you check to see if a trigger activated this frame without stopping the execution of the timeline. In fact, `TL.Peek()` isn't even an event, meaning you can call it outside of timelines!
