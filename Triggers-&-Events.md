@@ -34,6 +34,8 @@ function MyTrigger()
 end
 ```
 
+Note that I'm using a while loop and checking for the trigger's conditions before `TL.Step()` is called for the first time, this is necessary for triggers to behave properly.
+
 All triggers should start with the line `TL.CheckInfiniteLoop()`, this is because triggers are expected to pass through if their conditions are already met when they are called. Speaking more technically, a trigger should not call `TL.Step()` if it's required conditions are already met on the frame it's first called. This means if I call a trigger in a loop and forget to call `TL.Step()` myself, then it will result in an infinite loop. The `TL.CheckInfiniteLoop()` function will return an error instead of freezing the program in case that happens.
 
 Example of bad code.
