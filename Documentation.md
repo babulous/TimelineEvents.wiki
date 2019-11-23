@@ -7,6 +7,7 @@ TL.Attach()
 TLE uses love's callbacks to test some of the conditions for it's built in triggers. This function will automatically attach all the necessary functions to love's callbacks without replacing your code. Just call this function inside of your `love.load()` callback. If you don't want that for whatever reason you can call the callbacks below in your own code, which mirror love's callbacks.
 
 ```lua
+TL.update(...)
 TL.mousepressed(...)
 TL.mousereleased(...)
 TL.mousereleased(...)
@@ -30,6 +31,12 @@ TL.textinput(...)
 ```
 
 ### Basic functions
+
+```lua
+timeline = TL.Do(run)
+```
+
+Create a new timeline (exactly as you would to the timeline constructor), but let TLE update it automatically. `run` must be a function or callable table. Returns the created `timeline`. 
 
 ```lua
 dt = TL.GetDT()
