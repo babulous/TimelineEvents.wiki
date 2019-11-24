@@ -19,11 +19,11 @@ Timelines are designed as objects. To construct a new Timeline object, you can c
 Here's a hello world example. It will print hello world, wait a second, then say goodbye.
 
 ```lua
-  my_timeline = TL(function() 
-    print("Hello world!")
-    TL.Event.Wait(1)
-    print("Goodbye!")
-  end)
+my_timeline = TL(function() 
+  print("Hello world!")
+  TL.Event.Wait(1)
+  print("Goodbye!")
+end)
 ```
 
 ### Using Timelines
