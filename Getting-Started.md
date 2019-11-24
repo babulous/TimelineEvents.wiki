@@ -41,4 +41,4 @@ timeline = TL(function() -- 1
 end)
 ```
 
-I think you get the point.
+I think you get the point. Keep in mind that these branches won't be created until `timeline` is updated for the first time, timelines don't initialize immediately on construction.
