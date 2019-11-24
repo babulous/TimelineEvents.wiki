@@ -2,7 +2,29 @@
 
 ### Setting up
 
+TLE needs to hook into LOVE's callbacks in order for many of it's built in triggers to function. For convenience, you can write this inside of your `love.load()` function.
+
+```lua
+function love.load()
+  TL.Attach() -- automatically hook into love's callbacks
+end
+```
+
+And that's all the initializing that TLE needs for you to get started!
+
 ### Making Timelines
+
+Timelines are designed as objects. To construct a new Timeline object, you can call the `TL(run, args...)` namespace directly. The constructor requires a `run` function, or callable table. If you want, you can pass in arguments for your `run` function into the constructor too.
+
+Here's a hello world example. It will print hello world, wait a second, then say goodbye.
+
+```lua
+  my_timeline = TL(function() 
+    print("Hello world!")
+    TL.Event.Wait(1)
+    print("Goodbye!")
+  end)
+```
 
 ### Using Timelines
 
