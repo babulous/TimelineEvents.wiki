@@ -39,6 +39,9 @@ timeline = TL(function() -- 1
     TL.Event.Branch(function() end) -- 11
   end)
 end)
-timeline:Branch(function() end) -- 12
+timeline:Branch(function() 
+  TL.Event.Branch(function() end) -- 13
+end) -- 12
+timeline:Branch(function() end) -- 14
 
 ```
