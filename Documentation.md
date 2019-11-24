@@ -99,9 +99,7 @@ has_results = timeline:HasResults()
 results... = timeline:GetResults()
 ```
 ```lua
-for branch in timeline:Branches() do
-  -- ...
-end
+for branch in timeline:Branches()
 ```
 ```lua
 timeline:Pause()
