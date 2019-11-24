@@ -19,9 +19,12 @@ timeline = TL(function() -- 1
   end)
   TL.Event.Branch(function() end) -- 5
   TL.Event.Branch(function() -- 6
-    TL.Event.Branch(function() end) -- 7
-    TL.Event.Branch(function() end) -- 8
-    TL.Event.Branch(function() end) -- 9
+    TL.Event.Branch(function()  -- 7
+      TL.Event.Branch(function() end) -- 8
+      TL.Event.Branch(function() end) -- 9
+    end)
+    TL.Event.Branch(function() end) -- 10
+    TL.Event.Branch(function() end) -- 11
   end)
 end)
 ```
