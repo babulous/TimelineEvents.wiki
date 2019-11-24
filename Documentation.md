@@ -56,7 +56,7 @@ Get the number of frames that have passed up to this point.
 local success, results... = TL.Peek(trigger)
 ```
 
-Peek at the results of a trigger without stopping execution. Returns a boolean `success` as it's first result, and whatever the if `success` is `true` then it also returns whatever the trigger returned.
+Peek at the results of a trigger without stopping execution. Returns a boolean `success` as it's first result, and whatever the if `success` is `true` then it also returns whatever the trigger returned. This function can be called outside of timelines.
 <br/><br/>
 
 ```lua
