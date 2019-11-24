@@ -70,6 +70,7 @@ If your `run` function returns results, you can collect them by calling `timelin
 Another way of updating timelines is to let TLE update them automatically using the `TL.Do(run, args...)` function. This is probably a cleaner way of doing our hello world example. Here's what the whole program would look like.
 
 ```lua
+local TL = require 'timeline'
 function love.load()
   TL.Attach()
   TL.Do(function()
