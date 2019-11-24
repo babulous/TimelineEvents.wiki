@@ -72,6 +72,53 @@ success = TL.DidPeekTrigger()
 
 Get whether or not the last `TL.Peek(trigger)` call triggered or not.
 
+## The Timeline Object
+
+```lua
+timeline = TL(run)
+```
+```lua
+timeline:Step()
+```
+```lua
+timeline:Branch(run)
+```
+```lua
+status = timeline:GetStatus()
+```
+```lua
+is_running = timeline:IsRunning()
+```
+```lua
+is_done = timeline:IsDone()
+```
+```lua
+has_results = timeline:HasResults()
+```
+```lua
+results... = timeline:GetResults()
+```
+```lua
+for branch in timeline:Branches() do
+  -- ...
+end
+```
+```lua
+timeline:Pause()
+```
+```lua
+timeline:Unpause()
+```
+```lua
+is_paused = timeline:IsPaused()
+```
+```lua
+timeline:KillBranches()
+```
+```lua
+timeline:Kill()
+```
+
 ## The Event API
 
 The event API includes all of the functions inside of TimelineEvents that MUST be called within a timeline. If you call any of the functions on this page outside of a timeline TLE will return an error.<br/><br/>
