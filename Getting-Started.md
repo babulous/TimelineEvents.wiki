@@ -44,3 +44,5 @@ timeline:Branch(function() -- 12
 end)
 timeline:Branch(function() end) -- 14
 ```
+
+I think you get the point.
