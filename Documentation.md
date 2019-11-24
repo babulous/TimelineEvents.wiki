@@ -99,3 +99,8 @@ TL.Event.Die()
 ```
 
 Kill the currently running timeline. Equivelant to `TL.Event.Kill(0)`
+<br/><br/>
+
+```lua
+TL.Event.Branch(run)
+```
