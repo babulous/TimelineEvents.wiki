@@ -19,6 +19,7 @@ timeline = TL(function() -- 1
   end)
   TL.Event.Branch(function() end) -- 4
 end
+```
 
 Complex example
 
