@@ -37,7 +37,7 @@ Here's a hello world example. It will print hello world, wait a second, then say
 ```lua
 my_timeline = TL(function() 
   print("Hello world!")
-  TL.Event.Wait(1)
+  TL.Trigger.Wait(1)
   print("Goodbye!")
 end)
 ```
@@ -75,7 +75,7 @@ function love.load()
   TL.Attach()
   TL.Do(function()
     print("Hello world!")
-    TL.Event.Wait(1)
+    TL.Trigger.Wait(1)
     print("Goodbye!")
   end)
 end
