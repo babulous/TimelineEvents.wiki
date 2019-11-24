@@ -119,7 +119,7 @@ I think you get the point. Keep in mind that these branches won't be created unt
 
 ## Some more examples
 
-Konami code example
+Konami code trigger
 
 ```lua
 todo
