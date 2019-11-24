@@ -1,5 +1,20 @@
 ### Purpose
 
+The motivation behind using coroutines in this way was to make writing cutscene code much easier. This way, we can write the events of a cutscene in the order they happen.
+
+A crude example:
+
+```
+walk_over_to_other_character()
+say_something()
+dramatic_pause()
+run_away()
+```
+
+And the events would play out in that order.
+
+Beyond that, TLE is also useful for writing complex animations, listening for a sequence of events like a cheat code, and probably more. Any time there's stuff happening over time, that's where TLE will be useful.
+
 ### Setting up
 
 TLE needs to listen LOVE's callbacks in order for many of it's built in triggers to function. TLE mirrors all of the necessary callbacks in the `TL` namespace (i.e. `TL.keypressed()`). You can call them manually if you want, but for convenience, you can write this inside of your `love.load()` function to set it all up automatically.
