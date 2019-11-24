@@ -33,10 +33,10 @@ TL.textinput(...)
 ### Basic functions
 
 ```lua
-timeline = TL.Do(run)
+timeline = TL.Do(run, args...)
 ```
 
-Create a new timeline (exactly as you would to the timeline constructor), but let TLE update it automatically. `run` must be a function or callable table. Returns the created `timeline`. 
+Create a new timeline (exactly as you would to the timeline constructor), but let TLE update it automatically. `run` must be a function or callable table. You can also pass in arguments for the run function if you like. Returns the created `timeline`. 
 
 ```lua
 dt = TL.GetDT()
@@ -75,13 +75,13 @@ Get whether or not the last `TL.Peek(trigger)` call triggered or not.
 ## The Timeline Object
 
 ```lua
-timeline = TL(run)
+timeline = TL(run, args...)
 ```
 ```lua
-timeline:Step()
+is_alive = timeline:Step()
 ```
 ```lua
-timeline:Branch(run)
+timeline = timeline:Branch(run, args...)
 ```
 ```lua
 status = timeline:GetStatus()
