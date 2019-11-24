@@ -56,7 +56,7 @@ function TriggerOnMouseHover(l, t, w, h)
   local r, b = l + w, t + h
   local x, y = love.mouse.getPosition()
   while not (x >= l and x <= r and y >= t and y <= b) do
-    x, y = TL.Event.MouseMoved()
+    x, y = TL.Trigger.MouseMoved()
   end
 end
 ```
