@@ -114,7 +114,7 @@ is_paused = timeline:IsPaused()
 timeline:KillBranches()
 ```
 ```lua
-timeline:Kill()
+timeline:Die()
 ```
 
 ## The Event API
