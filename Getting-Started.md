@@ -26,19 +26,6 @@ my_timeline = TL(function()
 end)
 ```
 
-Another way of updating timelines is to let TLE update them automatically using the `TL.Do(run, args...)` function. This is probably a cleaner way of doing our hello world example. Here's what the whole program would look like.
-
-```lua
-function love.load()
-  TL.Attach()
-  TL.Do(function()
-    print("Hello world!")
-    TL.Event.Wait(1)
-    print("Goodbye!")
-  end)
-end
-```
-
 ### Using Timelines
 
 Timelines need to be updated. Timeline updates are called "steps" in the library. Updating looks like this.
@@ -58,6 +45,19 @@ function love.update(dt)
        my_timeline = nil
     end
   end
+end
+```
+
+Another way of updating timelines is to let TLE update them automatically using the `TL.Do(run, args...)` function. This is probably a cleaner way of doing our hello world example. Here's what the whole program would look like.
+
+```lua
+function love.load()
+  TL.Attach()
+  TL.Do(function()
+    print("Hello world!")
+    TL.Event.Wait(1)
+    print("Goodbye!")
+  end)
 end
 ```
 
