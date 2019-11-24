@@ -1,4 +1,4 @@
-### Purpose
+## Purpose
 
 The motivation behind using coroutines in this way was to make writing cutscene code much easier. This way, we can write the events of a cutscene in the order they happen.
 
@@ -15,7 +15,7 @@ And the events would play out in that order.
 
 Beyond that, TLE is also useful for writing complex animations, listening for a sequence of events like a cheat code, and probably more. Any time there's stuff happening over time, that's where TLE will be useful.
 
-### Setting up
+## Setting up
 
 TLE needs to listen LOVE's callbacks in order for many of it's built in triggers to function. TLE mirrors all of the necessary callbacks in the `TL` namespace (i.e. `TL.keypressed()`). You can call them manually if you want, but for convenience, you can write this inside of your `love.load()` function to set it all up automatically.
 
@@ -27,7 +27,7 @@ end
 
 And that's all the initializing that TLE needs for you to get started!
 
-### Making Timelines
+## Making Timelines
 
 Timelines are designed as objects. To construct a new Timeline object, you can call the `TL(run, args...)` namespace directly. The constructor requires a `run` function, or callable table. If you want, you can pass in arguments for your `run` function into the constructor too.
 
@@ -41,7 +41,7 @@ my_timeline = TL(function()
 end)
 ```
 
-### Using Timelines
+## Using Timelines
 
 Timelines need to be updated. Timeline updates are called "steps" in the library. Updating looks like this.
 
@@ -79,7 +79,7 @@ function love.load()
 end
 ```
 
-### Calling order of branches
+## Calling order of branches
 
 Timelines are recursive structures, they have a list of branches which may have their own branches and so on. The parent is updated first, then it's branches are updated in the order they were created, if a branch has branches of it's own, it will update it's branches as part of it's own update until moving onto the next branch in it's parent timeline. When a branch is created by `TL.Event.Branch(run)` it updates immediately, but branches created by `timeline:Branch(run)` will wait until the next `timeline:Step()` to update for the first time.
 
