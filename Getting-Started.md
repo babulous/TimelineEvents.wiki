@@ -2,7 +2,7 @@
 
 ### Setting up
 
-TLE needs to hook into LOVE's callbacks in order for many of it's built in triggers to function. For convenience, you can write this inside of your `love.load()` function.
+TLE needs to listen LOVE's callbacks in order for many of it's built in triggers to function. TLE mirrors all of the necessary callbacks in the `TL` namespace (i.e. `TL.keypressed()`). You can call them manually if you want, but for convenience, you can write this inside of your `love.load()` function to set it all up automatically.
 
 ```lua
 function love.load()
@@ -28,7 +28,25 @@ Here's a hello world example. It will print hello world, wait a second, then say
 
 ### Using Timelines
 
-todo
+Timelines need to be updated. Timeline updates are called "steps" in the library. Updating looks like this.
+
+```lua
+function love.update(dt)
+  my_timeline:Step()
+end
+```
+
+After our hello world example prints out "Goodbye" the timeline dies. If a timeline finishes then `timeline:Step()` will return `false`. However, you can also check by calling `timeline:IsDone()`, or by calling `timeline:GetStatus() == "Dead"` or even `not timeline:IsRunning()`. Let's modify this example to delete our `my_timeline` object after it's done.
+
+```lua
+function love.update(dt)
+  if my_timeline then
+    if not my_timeline:Step() then
+       my_timeline = nil
+    end
+  end
+end
+```
 
 ### Calling order of branches
 
