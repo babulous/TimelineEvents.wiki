@@ -36,6 +36,7 @@ function love.load()
     TL.Event.Wait(1)
     print("Goodbye!")
   end)
+end
 ```
 
 ### Using Timelines
