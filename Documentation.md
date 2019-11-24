@@ -57,12 +57,14 @@ local success, results... = TL.Peek(trigger)
 ```
 
 Peek at the results of a trigger without stopping execution. Returns a boolean `success` as it's first result, and whatever the if `success` is `true` then it also returns whatever the trigger returned.
+<br/><br/>
 
 ```lua
 results... = TL.GetPeekResults()
 ```
 
 Get whatever results were returned by the last `TL.Peek(trigger)` call.
+<br/><br/>
 
 ```lua
 success = TL.DidPeekTrigger()
