@@ -53,17 +53,22 @@ Get the number of frames that have passed up to this point.
 <br/><br/>
 
 ```lua
-TL.Peek(trigger)
+local success, results... = TL.Peek(trigger)
 ```
+
+Peek at the results of a trigger without stopping execution. Returns a boolean `success` as it's first result, and whatever the if `success` is `true` then it also returns whatever the trigger returned.
+
 ```lua
-TL.GetPeekResults()
+results... = TL.GetPeekResults()
 ```
+
+Get whatever results were returned by the last `TL.Peek(trigger)` call.
+
 ```lua
-TL.DidPeekTrigger()
+success = TL.DidPeekTrigger()
 ```
-```lua
-TL.Do(run)
-```
+
+Get whether or not the last `TL.Peek(trigger)` call triggered or not.
 
 ## The Event API
 
