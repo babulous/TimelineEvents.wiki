@@ -14,7 +14,7 @@ And that's all the initializing that TLE needs for you to get started!
 
 ### Making Timelines
 
-Timelines are designed as objects. To construct a new Timeline object, you can call the `TL(run, args...)` namespace directly. The constructor requires a `run` function, or callable table. If you want, you can pass in arguments for your `run` function into the constructor too.
+Timelines are designed as objects. To construct a new Timeline object, you can call the <br/>`TL(run, args...)` namespace directly. The constructor requires a `run` function, or callable table. If you want, you can pass in arguments for your `run` function into the constructor too.
 
 Here's a hello world example. It will print hello world, wait a second, then say goodbye.
 
