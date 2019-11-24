@@ -19,3 +19,19 @@ Here's a graph representing a timeline structure, the number represents the orde
 | \        | \ \
 3, 4       7, 8, 9
 ```
+
+Code would look like this.
+```lua
+timeline = TL(function()
+  TL.Event.Branch(function() 
+    TL.Event.Branch(function() end)
+    TL.Event.Branch(function() end)
+  end)
+  TL.Event.Branch(function() end)
+  TL.Event.Branch(function() 
+    TL.Event.Branch(function() end)
+    TL.Event.Branch(function() end)
+    TL.Event.Branch(function() end)
+  end)
+end)
+```
