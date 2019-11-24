@@ -1,5 +1,7 @@
 ### Purpose
 
+### Setting up
+
 ### Making Timelines
 
 ### Using Timelines
