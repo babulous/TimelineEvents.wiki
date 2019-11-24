@@ -20,6 +20,7 @@ Beyond that, TLE is also useful for writing complex animations, listening for a 
 TLE needs to listen LOVE's callbacks in order for many of it's built in triggers to function. TLE mirrors all of the necessary callbacks in the `TL` namespace (i.e. `TL.keypressed()`). You can call them manually if you want, but for convenience, you can write this inside of your `love.load()` function to set it all up automatically.
 
 ```lua
+require 'timeline'
 function love.load()
   TL.Attach() -- automatically hook into love's callbacks
 end
