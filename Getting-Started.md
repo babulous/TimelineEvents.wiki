@@ -56,7 +56,8 @@ After our hello world example prints out "Goodbye" the timeline dies. If a timel
 ```lua
 function love.update(dt)
   if my_timeline then
-    if not my_timeline:Step() then
+    my_timeline:Step()
+    if my_timeline:IsDone() then
        my_timeline = nil
     end
   end
