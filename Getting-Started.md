@@ -51,7 +51,7 @@ function love.update(dt)
 end
 ```
 
-After our hello world example prints out "Goodbye" the timeline dies. If a timeline finishes then `timeline:Step()` will return `false`. However, you can also check by calling `timeline:IsDone()`, or by calling `timeline:GetStatus() == "Dead"` or even `not timeline:IsRunning()`. Let's modify this example to delete our `my_timeline` object after it's done.
+After our hello world example prints out "Goodbye" the timeline dies. If a timeline finishes then `timeline:Step()` will return `false`. However, you can also check by calling `timeline:IsDone()`, or by calling `timeline:GetStatus() == "Dead"`. Let's modify this example to delete our `my_timeline` object after it's done.
 
 ```lua
 function love.update(dt)
