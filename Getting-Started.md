@@ -1,5 +1,3 @@
-todo
-
 ### Making Timelines
 
 ### Using Timelines
