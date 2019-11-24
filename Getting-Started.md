@@ -14,6 +14,8 @@ Here's a graph representing a timeline structure, the number represents the orde
 
 ```
 1
-2,    5, 6
-3, 4     7, 8, 9
+|    \    \
+2,    5,   6
+| \        | \ \
+3, 4       7, 8, 9
 ```
