@@ -77,45 +77,93 @@ Get whether or not the last `TL.Peek(trigger)` call triggered or not.
 ```lua
 timeline = TL(run, args...)
 ```
+
+Create a new Timeline. `run` is a function or callable table to be used for timeline execution, `args...` is whatever arguments you want to give to `run`.
+
 ```lua
 is_alive = timeline:Step()
 ```
+
+Update a timeline. Returns a boolean `true` if the timeline is still running or `false` if the timeline has finished.
+
 ```lua
 timeline = timeline:Branch(run, args...)
 ```
+
+Create a new child timeline from outside of timeline execution (see TL.Event.Branch). Branches will update along with the timeline when `Timeline:Step` is called. The calling order of branches is the order they were added, if a branch has it's own subbranches then the subbranches will be called before the next branch in it's parent. Branches created with `Timeline:Branch` will initialize the next time `Timeline:Step` is called. 
+
+Returns the branch's `timeline` object.
+
 ```lua
 status = timeline:GetStatus()
 ```
+
+Get the `status` string of a timeline. The statuses are as follows:
+
+- `Running` when a timeline is currently in execution
+- `Delegating` when a timeline is running it's branches
+- `Suspended` when a timeline is not running, but has execution left
+- `Dead` when a timeline has finished execution
+
 ```lua
 is_running = timeline:IsRunning()
 ```
+
+Returns boolean whether or not a timeline `is_running` or not, this includes when the timeline's status is `"Delegating"`.
+
 ```lua
 is_done = timeline:IsDone()
 ```
+
+Returns boolean `is_done` if a timeline's status is `"Dead"`.
+
 ```lua
 has_results = timeline:HasResults()
 ```
+
+Returns boolean `has_results` from a finished timeline stating whether or not the timeline's run function has returned any results at the end.
+
 ```lua
 results... = timeline:GetResults()
 ```
+
+Return the `results`, if any, of a finished timeline.
+ 
 ```lua
 for branch in timeline:Branches()
 ```
+
+Iterate through all of a timeline's `branch` Timeline objects in their respective order (does not include subbranches).
+
 ```lua
 timeline:Pause()
 ```
+
+Pause a timeline, this will ignore any calls to `Timeline:Step` until the timeline is unpaused.
+
 ```lua
 timeline:Unpause()
 ```
+
+Unpause a timeline.
+
 ```lua
 is_paused = timeline:IsPaused()
 ```
-```lua
-timeline:KillBranches()
-```
+
+Returns boolean `is_paused` on whether or not a timeline has been paused.
+
 ```lua
 timeline:Die()
 ```
+
+Kill a timeline, this will automatically kill all of a timeline's branches and subbranches as well. The timeline's status will be set to `"Dead"` after calling this function.
+
+```lua
+timeline:KillBranches()
+```
+
+Kill all of a timeline's branches and, subsequently subbranches too.
 
 ## The Event API
 
