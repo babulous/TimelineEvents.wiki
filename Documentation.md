@@ -217,37 +217,41 @@ TL.Trigger.OnTimelineDone()
 
 These triggers are simply reflections of the LOVE's built-in events. They all follow the same format and simply return what you would expect from LOVE's usual events. However, if you pass the string `"All"` into the function you will get an iterator for all of the events of this type that occurred this frame.
 
-```lua TL.Trigger.KeyPressed(all)```
-```lua TL.Trigger.KeyReleased(all)```
-```lua TL.Trigger.MousePressed(all)```
-```lua TL.Trigger.MouseReleased(all)```
-```lua TL.Trigger.MouseMoved(all)```
-```lua TL.Trigger.WheelMoved(all)```
-```lua TL.Trigger.TouchPressed(all)```
-```lua TL.Trigger.TouchReleased(all)```
-```lua TL.Trigger.TouchMoved(all)```
-```lua TL.Trigger.GamepadPressed(all)```
-```lua TL.Trigger.GamepadReleased(all)```
-```lua TL.Trigger.GamepadAxis(all)```
-```lua TL.Trigger.JoystickPressed(all)```
-```lua TL.Trigger.JoystickReleased(all)``` 
-```lua TL.Trigger.JoystickAxis(all)``` 
-```lua TL.Trigger.JoystickHat(all)``` 
-```lua TL.Trigger.JoystickAdded(all)``` 
-```lua TL.Trigger.JoystickRemoved(all)``` 
-```lua TL.Trigger.TextInput(all)``` 
-```lua TL.Trigger.Visible(all)``` 
-```lua TL.Trigger.Resize(all)``` 
-```lua TL.Trigger.MouseFocus(all)``` 
-```lua TL.Trigger.Focus(all)``` 
+```lua 
+TL.Trigger.KeyPressed(all)
+TL.Trigger.KeyReleased(all)
+TL.Trigger.MousePressed(all)
+TL.Trigger.MouseReleased(all)
+TL.Trigger.MouseMoved(all)
+TL.Trigger.WheelMoved(all)
+TL.Trigger.TouchPressed(all)
+TL.Trigger.TouchReleased(all)
+TL.Trigger.TouchMoved(all)
+TL.Trigger.GamepadPressed(all)
+TL.Trigger.GamepadReleased(all)
+TL.Trigger.GamepadAxis(all)
+TL.Trigger.JoystickPressed(all)
+TL.Trigger.JoystickReleased(all)
+TL.Trigger.JoystickAxis(all)
+TL.Trigger.JoystickHat(all)
+TL.Trigger.JoystickAdded(all)
+TL.Trigger.JoystickRemoved(all)
+TL.Trigger.TextInput(all)
+TL.Trigger.Visible(all)
+TL.Trigger.Resize(all)
+TL.Trigger.MouseFocus(all)
+TL.Trigger.Focus(all)
+``` 
 
 The next set of triggers are similar to the above, but will take parameters and only trigger when that particular input was given.
 
-```lua TL.Trigger.OnKeyPressed(key)```
-```lua TL.Trigger.OnKeyReleased(key)```
-```lua TL.Trigger.OnMousePressed(butt)```
-```lua TL.Trigger.OnMouseReleased(butt)```
-```lua TL.Trigger.OnJoystickPressed(butt)```
-```lua TL.Trigger.OnJoystickReleased(butt)```
-```lua TL.Trigger.OnGamepadPressed(butt)```
-```lua TL.Trigger.OnGamepadReleased(butt)```
+```lua 
+TL.Trigger.OnKeyPressed(key)
+TL.Trigger.OnKeyReleased(key)
+TL.Trigger.OnMousePressed(butt)
+TL.Trigger.OnMouseReleased(butt)
+TL.Trigger.OnJoystickPressed(butt)
+TL.Trigger.OnJoystickReleased(butt)
+TL.Trigger.OnGamepadPressed(butt)
+TL.Trigger.OnGamepadReleased(butt)
+```
