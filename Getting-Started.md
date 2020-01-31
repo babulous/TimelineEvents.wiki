@@ -119,17 +119,3 @@ end)
 I think you get the point.
 
 Keep in mind that these branches won't be created until `timeline` is updated for the first time, timelines don't initialize immediately on construction unless they are created with `TL.Event.Branch(run)`. This means timelines created with `TL(run)` or `timeline:Branch(run)` will wait until the first `timeline:Step()` to initialize.
-
-## Some more examples
-
-Konami code trigger
-
-```lua
-todo
-```
-
-Console chat with user
-
-```lua
-todo
-```
