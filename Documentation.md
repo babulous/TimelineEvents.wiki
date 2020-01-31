@@ -241,7 +241,6 @@ Hold execution until a given `timeline` has finished.
 ## LOVE Triggers
 
 These triggers are simply reflections of the LOVE's built-in events. They all follow the same format and simply return what you would expect from LOVE's usual events. However, if you pass the string `"All"` into the function you will get an iterator for all of the events of this type that occurred this frame.
-<br/><br/>
 
 ```lua 
 TL.Trigger.KeyPressed([all])
@@ -270,7 +269,6 @@ TL.Trigger.Focus([all])
 ``` 
 
 The next set of triggers are similar to the above, but will take parameters and only trigger when that particular input was given.
-<br/><br/>
 
 ```lua 
 TL.Trigger.OnKeyPressed(key)
