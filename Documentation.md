@@ -33,7 +33,7 @@ TL.textinput(...)
 ### Basic functions
 
 ```lua
-timeline = TL.Do(run, args...)
+timeline = TL.Do(run, [args...])
 ```
 
 Create a new timeline (exactly as you would to the timeline constructor), but let TLE update it automatically. `run` must be a function or callable table. You can also pass in arguments for the run function if you like. Returns the created `timeline`. 
@@ -75,7 +75,7 @@ Get whether or not the last `TL.Peek(trigger)` call triggered or not.
 ## The Timeline Object
 
 ```lua
-timeline = TL(run, args...)
+timeline = TL(run, [args...])
 ```
 
 Create a new Timeline. `run` is a function or callable table to be used for timeline execution, `args...` is whatever arguments you want to give to `run`.
@@ -87,7 +87,7 @@ is_alive = timeline:Step()
 Update a timeline. Returns a boolean `true` if the timeline is still running or `false` if the timeline has finished.
 
 ```lua
-timeline = timeline:Branch(run, args...)
+timeline = timeline:Branch(run, [args...])
 ```
 
 Create a new child timeline from outside of timeline execution (see TL.Event.Branch). Branches will update along with the timeline when `Timeline:Step` is called. The calling order of branches is the order they were added, if a branch has it's own subbranches then the subbranches will be called before the next branch in the top level. Branches created with `Timeline:Branch` will initialize the next time `Timeline:Step` is called. 
@@ -218,29 +218,29 @@ TL.Trigger.OnTimelineDone()
 These triggers are simply reflections of the LOVE's built-in events. They all follow the same format and simply return what you would expect from LOVE's usual events. However, if you pass the string `"All"` into the function you will get an iterator for all of the events of this type that occurred this frame.
 
 ```lua 
-TL.Trigger.KeyPressed(all)
-TL.Trigger.KeyReleased(all)
-TL.Trigger.MousePressed(all)
-TL.Trigger.MouseReleased(all)
-TL.Trigger.MouseMoved(all)
-TL.Trigger.WheelMoved(all)
-TL.Trigger.TouchPressed(all)
-TL.Trigger.TouchReleased(all)
-TL.Trigger.TouchMoved(all)
-TL.Trigger.GamepadPressed(all)
-TL.Trigger.GamepadReleased(all)
-TL.Trigger.GamepadAxis(all)
-TL.Trigger.JoystickPressed(all)
-TL.Trigger.JoystickReleased(all)
-TL.Trigger.JoystickAxis(all)
-TL.Trigger.JoystickHat(all)
-TL.Trigger.JoystickAdded(all)
-TL.Trigger.JoystickRemoved(all)
-TL.Trigger.TextInput(all)
-TL.Trigger.Visible(all)
-TL.Trigger.Resize(all)
-TL.Trigger.MouseFocus(all)
-TL.Trigger.Focus(all)
+TL.Trigger.KeyPressed([all])
+TL.Trigger.KeyReleased([all])
+TL.Trigger.MousePressed([all])
+TL.Trigger.MouseReleased([all])
+TL.Trigger.MouseMoved([all])
+TL.Trigger.WheelMoved([all])
+TL.Trigger.TouchPressed([all])
+TL.Trigger.TouchReleased([all])
+TL.Trigger.TouchMoved([all])
+TL.Trigger.GamepadPressed([all])
+TL.Trigger.GamepadReleased([all])
+TL.Trigger.GamepadAxis([all])
+TL.Trigger.JoystickPressed([all])
+TL.Trigger.JoystickReleased([all])
+TL.Trigger.JoystickAxis([all])
+TL.Trigger.JoystickHat([all])
+TL.Trigger.JoystickAdded([all])
+TL.Trigger.JoystickRemoved([all])
+TL.Trigger.TextInput([all])
+TL.Trigger.Visible([all])
+TL.Trigger.Resize([all])
+TL.Trigger.MouseFocus([all])
+TL.Trigger.Focus([all])
 ``` 
 
 The next set of triggers are similar to the above, but will take parameters and only trigger when that particular input was given.
