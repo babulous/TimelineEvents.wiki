@@ -90,7 +90,7 @@ Update a timeline. Returns a boolean `true` if the timeline is still running or 
 timeline = timeline:Branch(run, args...)
 ```
 
-Create a new child timeline from outside of timeline execution (see TL.Event.Branch). Branches will update along with the timeline when `Timeline:Step` is called. The calling order of branches is the order they were added, if a branch has it's own subbranches then the subbranches will be called before the next branch in it's parent. Branches created with `Timeline:Branch` will initialize the next time `Timeline:Step` is called. 
+Create a new child timeline from outside of timeline execution (see TL.Event.Branch). Branches will update along with the timeline when `Timeline:Step` is called. The calling order of branches is the order they were added, if a branch has it's own subbranches then the subbranches will be called before the next branch in the top level. Branches created with `Timeline:Branch` will initialize the next time `Timeline:Step` is called. 
 
 Returns the branch's `timeline` object.
 
@@ -173,27 +173,81 @@ The event API includes all of the functions inside of TimelineEvents that MUST b
 TL.Step()
 ```
 
-The heart of events. It's job is simple, it will stop execution for one frame, or until the next time `timeline:Step()` is called. <br/><br/> 
+The heart of events. It's job is simple, it will stop execution for one frame, or until the next time `timeline:Step()` is called.
 
 ```lua
 TL.Current()
 ```
 
-Simply returns the timeline object that is currently running. <br/><br/>
+Simply returns the timeline object that is currently running.
 
 ```lua
 TL.Event.Kill([index])
 ```
 
-Kill a timeline relative to the currently running timeline based on `index`. A positive `index` returns an error. An `index` of `0` will kill the current timeline. The default value for `index` is `0`.<br/><br/>
+Kill a timeline relative to the currently running timeline based on `index`. A positive `index` returns an error. An `index` of `0` will kill the current timeline. The default value for `index` is `0`.
 
 ```lua
 TL.Event.Die()
 ```
 
 Kill the currently running timeline. Equivelant to `TL.Event.Kill(0)`
-<br/><br/>
 
 ```lua
 TL.Event.Branch(run)
 ```
+
+Branch a timeline from within the timeline. Timelines created this way will initialize immediately.
+
+```lua
+TL.Event.Wait(time)
+```
+
+Hold execution until the amount of `time` in seconds has elapsed.
+
+## The Trigger API
+
+Triggers are just another type of event with the specific purpose of waiting for certain program states to be met. [See the triggers and events tutorial to know more.](https://github.com/babulous/TimelineEvents/wiki/Tutorial-%7C-Triggers-&-Events)
+
+```lua
+TL.Trigger.OnTimelineDone()
+```
+
+## LOVE Triggers
+
+These triggers are simply reflections of the LOVE's built-in events. They all follow the same format and simply return what you would expect from LOVE's usual events. However, if you pass the string `"All"` into the function you will get an iterator for all of the events of this type that occurred this frame.
+
+```lua TL.Trigger.KeyPressed(all)```
+```lua TL.Trigger.KeyReleased(all)```
+```lua TL.Trigger.MousePressed(all)```
+```lua TL.Trigger.MouseReleased(all)```
+```lua TL.Trigger.MouseMoved(all)```
+```lua TL.Trigger.WheelMoved(all)```
+```lua TL.Trigger.TouchPressed(all)```
+```lua TL.Trigger.TouchReleased(all)```
+```lua TL.Trigger.TouchMoved(all)```
+```lua TL.Trigger.GamepadPressed(all)```
+```lua TL.Trigger.GamepadReleased(all)```
+```lua TL.Trigger.GamepadAxis(all)```
+```lua TL.Trigger.JoystickPressed(all)```
+```lua TL.Trigger.JoystickReleased(all)``` 
+```lua TL.Trigger.JoystickAxis(all)``` 
+```lua TL.Trigger.JoystickHat(all)``` 
+```lua TL.Trigger.JoystickAdded(all)``` 
+```lua TL.Trigger.JoystickRemoved(all)``` 
+```lua TL.Trigger.TextInput(all)``` 
+```lua TL.Trigger.Visible(all)``` 
+```lua TL.Trigger.Resize(all)``` 
+```lua TL.Trigger.MouseFocus(all)``` 
+```lua TL.Trigger.Focus(all)``` 
+
+The next set of triggers are similar to the above, but will take parameters and only trigger when that particular input was given.
+
+```lua TL.Trigger.OnKeyPressed(key)```
+```lua TL.Trigger.OnKeyReleased(key)```
+```lua TL.Trigger.OnMousePressed(butt)```
+```lua TL.Trigger.OnMouseReleased(butt)```
+```lua TL.Trigger.OnJoystickPressed(butt)```
+```lua TL.Trigger.OnJoystickReleased(butt)```
+```lua TL.Trigger.OnGamepadPressed(butt)```
+```lua TL.Trigger.OnGamepadReleased(butt)```
