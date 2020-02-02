@@ -17,7 +17,7 @@ Beyond that, TLE is also useful for writing complex animations, listening for a 
 
 ## Setting up
 
-TLE needs to listen LOVE's callbacks in order for many of it's built in triggers to function. TLE mirrors all of the necessary callbacks in the `TL` namespace (i.e. `TL.keypressed()`). You can call them manually if you want, but for convenience, you can write this inside of your `love.load()` function to set it all up automatically.
+TLE needs to listen to LOVE's callbacks in order for many of it's built in triggers to function. TLE mirrors all of the necessary callbacks in the `TL` namespace (i.e. `TL.keypressed()`). You can call them manually if you want, but for convenience, you can write this inside of your `love.load()` function to set it all up automatically.
 
 ```lua
 local TL = require 'timeline'
@@ -37,7 +37,7 @@ Here's a hello world example. It will print hello world, wait a second, then say
 ```lua
 my_timeline = TL(function() 
   print("Hello world!")
-  TL.Trigger.Wait(1)
+  TL.Event.Wait(1)
   print("Goodbye!")
 end)
 ```
