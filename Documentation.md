@@ -10,7 +10,7 @@ TLE uses love's callbacks to test some of the conditions for it's built in trigg
 TL.update(...)
 TL.mousepressed(...)
 TL.mousereleased(...)
-TL.mousereleased(...)
+TL.mousemoved(...)
 TL.wheelmoved(...)
 TL.mousefocus(...)
 TL.focus(...)
