@@ -74,6 +74,13 @@ success = TL.DidPeekTrigger()
 Get whether or not the last `TL.Peek(trigger)` call triggered or not.
 <br/><br/>
 
+```lua
+timeline = TL.Require(path)
+```
+
+Require a file and load it directly into a Timeline object.
+<br/><br/>
+
 ## The Timeline Object
 
 ```lua
@@ -181,6 +188,13 @@ timeline:KillBranches()
 Kill all of a timeline's branches and, subsequently subbranches too.
 <br/><br/>
 
+```lua
+typename = timeline:type()
+```
+
+Returns the type of this object for better LÖVE integration.
+<br/><br/>
+
 ## The Event API
 
 The event API includes all of the functions inside of TimelineEvents that MUST be called within a timeline. If you call any of the functions on this page outside of a timeline TLE will return an error.<br/><br/>
@@ -225,6 +239,13 @@ TL.Event.Wait(time)
 ```
 
 Hold execution until the amount of `time` in seconds has elapsed.
+<br/><br/>
+
+```lua
+TL.Event.Suspend(steps)
+```
+
+Hold execution until the amount of `steps` have elapsed.
 
 ## The Trigger API
 
