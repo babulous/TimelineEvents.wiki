@@ -189,7 +189,7 @@ Kill all of a timeline's branches and, subsequently subbranches too.
 <br/><br/>
 
 ```lua
-typename = timeline:type()
+"Timeline" = timeline:type()
 ```
 
 Returns the type string `"Timeline"` of this object.
