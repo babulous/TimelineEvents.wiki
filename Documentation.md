@@ -192,7 +192,7 @@ Kill all of a timeline's branches and, subsequently subbranches too.
 typename = timeline:type()
 ```
 
-Returns the type string `"Timeline"` of this object for better LÖVE integration.
+Returns the type string `"Timeline"` of this object.
 <br/><br/>
 
 ## The Event API
